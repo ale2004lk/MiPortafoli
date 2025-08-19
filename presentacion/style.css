@@ -1,0 +1,183 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 15;
+    padding: 0;
+}
+
+header {
+    background: #222;
+    color: rgb(251, 248, 248);
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: rgb(246, 243, 243);
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 20px;
+}
+
+.proyecto {
+    background: #c8c6c6;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #222;
+    color: rgb(255, 255, 255);
+}
+/* Efecto de entrada suave */
+section {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease-out;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Enlace activo */
+nav a.activo {
+    border-bottom: 2px solid #ff9800;
+    color: #ff9800;
+}
+.redes {
+    margin-top: 10px;
+}
+
+.redes a {
+    display: inline-block;
+    margin: 0 10px;
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.redes a:hover {
+    color: #ff9800;
+}
+.redes a {
+    font-size: 24px;
+    margin: 0 15px;
+    color: #222;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.redes a:hover {
+    color: #ff9800;
+    transform: scale(1.2);
+}
+
+/* ===== PORTADA ===== */
+.portada {
+    position: relative;
+    height: 100vh; /* ocupa toda la pantalla */
+    background: url("img/portada.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* Capa oscura sobre la imagen */
+.portada .overlay {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.portada h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.portada p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Botón */
+.btn-portada {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ff9800;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.btn-portada:hover {
+    background: #e68900;
+    transform: scale(1.1);
+}
+
+/* Animación de rebote */
+@keyframes rebote {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-12px);
+    }
+    60% {
+        transform: translateY(-6px);
+    }
+}
+
+.btn-portada {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ff9800;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    transition: background 0.3s;
+    animation: rebote 2s infinite;
+}
+
+.btn-portada:hover {
+    background: #e68900;
+    transform: scale(1.1);
+    animation: none; /* al pasar el mouse, se detiene el rebote */
+}
+
+
+
+.portada {
+    position: relative;
+    height: 100vh; /* ocupa toda la pantalla */
+    background: url("img/h.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+
+
+
+
+
+
+
